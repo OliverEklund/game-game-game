@@ -14,7 +14,7 @@ export default class Game {
         this.gameObjects = [
             new Rectangle(this, 50, 50, 100, 100, 'red'),
             new Rectangle(this, 200, 150, 150, 75, 'blue'),
-            new Circle(this, 500, 300, 20, 20, 'green')
+            new Circle(this, 500, 300, 5, 'green')
         ]
     }
 
